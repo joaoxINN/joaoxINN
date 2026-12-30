@@ -1,5 +1,5 @@
 <!-- Os textos dos cartões ficam dentro dos arquivos .svg da pasta imagens -->
-<p align="center"><img src="./imagens/banner.svg" width="100%" alt="João Benedito, de Fortaleza. De dia eu atendo, de noite eu programo."></p>
+<p align="center"><img src="./imagens/banner.svg" width="100%" alt="João Benedito, de Fortaleza."></p>
 
 <p align="center">
   <a href="https://joaoxinn.dev"><img src="./imagens/botao-site.svg" height="40" alt="Meu site: joaoxinn.dev"></a>
