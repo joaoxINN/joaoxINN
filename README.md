@@ -7,8 +7,7 @@
   <a href="mailto:contactjoao0706@gmail.com"><img src="./imagens/botao-email.svg" height="40" alt="E-mail"></a>
 </p>
 
-<p><img align="left" src="./imagens/sobre.svg" width="64.4%" alt="Sobre mim: estudo ADS na Unifor, trabalho na recepção de uma academia, já fiz suporte técnico na Amazon e sou fotógrafo e filmmaker"><img align="right" src="./imagens/globo.svg" width="35.5%" alt="Globo com linhas saindo de Fortaleza"><a href="https://www.credly.com/badges/6cb6c452-1263-41a2-afa9-648448476516"><img align="right" src="./imagens/certificacoes.svg" width="35.5%" alt="Certificados: Introdução à Cibersegurança, da Cisco, e Fundamentos da LGPD, da Enap"></a></p>
-<br clear="all">
+<p align="center"><img src="./imagens/apresentacao.svg" width="64.4%" alt="Sobre mim: estudo ADS na Unifor, trabalho na recepção de uma academia, já fiz suporte técnico na Amazon e sou fotógrafo e filmmaker"><a href="https://www.credly.com/badges/6cb6c452-1263-41a2-afa9-648448476516"><img src="./imagens/lateral.svg" width="35.5%" alt="Certificados: Introdução à Cibersegurança, da Cisco, e Fundamentos da LGPD, da Enap. Abre o emblema da Cisco"></a></p>
 
 <p align="center"><a href="https://joaoxinn.dev/#p-grc"><img src="./imagens/projeto-grc.svg" width="33.3%" alt="TOP UP GRC, em fase de testes"></a><a href="https://joaoxinn.dev/#p-marmokle"><img src="./imagens/projeto-marmokle.svg" width="33.3%" alt="Marmokle, quase no ar"></a><a href="https://joaoxinn.dev/#p-chat"><img src="./imagens/projeto-gerentinho.svg" width="33.3%" alt="Gerentinho, em fase de testes"></a></p>
 
